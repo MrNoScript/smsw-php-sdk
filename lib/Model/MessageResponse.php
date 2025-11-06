@@ -1,11 +1,12 @@
 <?php
+
 /**
  * MessageResponse
  *
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -27,16 +28,16 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Model;
+namespace TheSMSWorks\Client\Model;
 
 use \ArrayAccess;
-use \OpenAPI\Client\ObjectSerializer;
+use \TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * MessageResponse Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements \ArrayAccess<string, mixed>
@@ -46,17 +47,17 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     public const DISCRIMINATOR = null;
 
     /**
-      * The original name of the model.
-      *
-      * @var string
-      */
+     * The original name of the model.
+     *
+     * @var string
+     */
     protected static $openAPIModelName = 'MessageResponse';
 
     /**
-      * Array of property to type mappings. Used for (de)serialization
-      *
-      * @var string[]
-      */
+     * Array of property to type mappings. Used for (de)serialization
+     *
+     * @var string[]
+     */
     protected static $openAPITypes = [
         'batchid' => 'string',
         'content' => 'string',
@@ -64,7 +65,7 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'customerid' => 'string',
         'deliveryreporturl' => 'string',
         'destination' => 'float',
-        'failurereason' => '\OpenAPI\Client\Model\MessageResponseFailurereason',
+        'failurereason' => '\TheSMSWorks\Client\Model\MessageResponseFailurereason',
         'id' => 'string',
         'identifier' => 'string',
         'keyword' => 'string',
@@ -77,12 +78,12 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     ];
 
     /**
-      * Array of property to format mappings. Used for (de)serialization
-      *
-      * @var string[]
-      * @phpstan-var array<string, string|null>
-      * @psalm-var array<string, string|null>
-      */
+     * Array of property to format mappings. Used for (de)serialization
+     *
+     * @var string[]
+     * @phpstan-var array<string, string|null>
+     * @psalm-var array<string, string|null>
+     */
     protected static $openAPIFormats = [
         'batchid' => null,
         'content' => null,
@@ -103,34 +104,34 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     ];
 
     /**
-      * Array of nullable properties. Used for (de)serialization
-      *
-      * @var boolean[]
-      */
+     * Array of nullable properties. Used for (de)serialization
+     *
+     * @var boolean[]
+     */
     protected static array $openAPINullables = [
         'batchid' => false,
-		'content' => false,
-		'created' => false,
-		'customerid' => false,
-		'deliveryreporturl' => false,
-		'destination' => false,
-		'failurereason' => false,
-		'id' => false,
-		'identifier' => false,
-		'keyword' => false,
-		'messageid' => false,
-		'modified' => false,
-		'schedule' => false,
-		'status' => false,
-		'sender' => false,
-		'tag' => false
+        'content' => false,
+        'created' => false,
+        'customerid' => false,
+        'deliveryreporturl' => false,
+        'destination' => false,
+        'failurereason' => false,
+        'id' => false,
+        'identifier' => false,
+        'keyword' => false,
+        'messageid' => false,
+        'modified' => false,
+        'schedule' => false,
+        'status' => false,
+        'sender' => false,
+        'tag' => false
     ];
 
     /**
-      * If a nullable field gets set to null, insert it here
-      *
-      * @var boolean[]
-      */
+     * If a nullable field gets set to null, insert it here
+     *
+     * @var boolean[]
+     */
     protected array $openAPINullablesSetToNull = [];
 
     /**
@@ -354,14 +355,14 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     }
 
     /**
-    * Sets $this->container[$variableName] to the given data or to the given default Value; if $variableName
-    * is nullable and its value is set to null in the $fields array, then mark it as "set to null" in the
-    * $this->openAPINullablesSetToNull array
-    *
-    * @param string $variableName
-    * @param array  $fields
-    * @param mixed  $defaultValue
-    */
+     * Sets $this->container[$variableName] to the given data or to the given default Value; if $variableName
+     * is nullable and its value is set to null in the $fields array, then mark it as "set to null" in the
+     * $this->openAPINullablesSetToNull array
+     *
+     * @param string $variableName
+     * @param array  $fields
+     * @param mixed  $defaultValue
+     */
     private function setIfExists(string $variableName, array $fields, $defaultValue): void
     {
         if (self::isNullable($variableName) && array_key_exists($variableName, $fields) && is_null($fields[$variableName])) {
@@ -590,7 +591,7 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets failurereason
      *
-     * @return \OpenAPI\Client\Model\MessageResponseFailurereason|null
+     * @return \TheSMSWorks\Client\Model\MessageResponseFailurereason|null
      */
     public function getFailurereason()
     {
@@ -600,7 +601,7 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets failurereason
      *
-     * @param \OpenAPI\Client\Model\MessageResponseFailurereason|null $failurereason failurereason
+     * @param \TheSMSWorks\Client\Model\MessageResponseFailurereason|null $failurereason failurereason
      *
      * @return self
      */
@@ -920,7 +921,7 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -946,5 +947,3 @@ class MessageResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

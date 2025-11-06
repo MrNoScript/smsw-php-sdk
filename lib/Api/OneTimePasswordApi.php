@@ -1,10 +1,11 @@
 <?php
+
 /**
  * OneTimePasswordApi
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -26,7 +27,7 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Api;
+namespace TheSMSWorks\Client\Api;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
@@ -35,16 +36,16 @@ use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Psr7\MultipartStream;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\RequestOptions;
-use OpenAPI\Client\ApiException;
-use OpenAPI\Client\Configuration;
-use OpenAPI\Client\HeaderSelector;
-use OpenAPI\Client\ObjectSerializer;
+use TheSMSWorks\Client\ApiException;
+use TheSMSWorks\Client\Configuration;
+use TheSMSWorks\Client\HeaderSelector;
+use TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * OneTimePasswordApi Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -83,7 +84,7 @@ class OneTimePasswordApi
         ],
     ];
 
-/**
+    /**
      * @param ClientInterface $client
      * @param Configuration   $config
      * @param HeaderSelector  $selector
@@ -135,9 +136,9 @@ class OneTimePasswordApi
      * @param  string $messageid The ID of the OTP you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpMessageidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\OTPVerifyResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\OTPVerifyResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function otpMessageidGet($messageid, string $contentType = self::contentTypes['otpMessageidGet'][0])
     {
@@ -151,9 +152,9 @@ class OneTimePasswordApi
      * @param  string $messageid The ID of the OTP you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpMessageidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\OTPVerifyResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\OTPVerifyResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function otpMessageidGetWithHttpInfo($messageid, string $contentType = self::contentTypes['otpMessageidGet'][0])
     {
@@ -194,13 +195,13 @@ class OneTimePasswordApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\OTPVerifyResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\OTPVerifyResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\OTPVerifyResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\OTPVerifyResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -212,22 +213,22 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\OTPVerifyResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\OTPVerifyResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 404:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -239,22 +240,22 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -266,19 +267,19 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\OTPVerifyResponse';
+            $returnType = '\TheSMSWorks\Client\Model\OTPVerifyResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -305,13 +306,12 @@ class OneTimePasswordApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\OTPVerifyResponse',
+                        '\TheSMSWorks\Client\Model\OTPVerifyResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -319,7 +319,7 @@ class OneTimePasswordApi
                 case 404:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -327,7 +327,7 @@ class OneTimePasswordApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -367,7 +367,7 @@ class OneTimePasswordApi
      */
     public function otpMessageidGetAsyncWithHttpInfo($messageid, string $contentType = self::contentTypes['otpMessageidGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\OTPVerifyResponse';
+        $returnType = '\TheSMSWorks\Client\Model\OTPVerifyResponse';
         $request = $this->otpMessageidGetRequest($messageid, $contentType);
 
         return $this->client
@@ -446,7 +446,7 @@ class OneTimePasswordApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -466,7 +466,6 @@ class OneTimePasswordApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -506,12 +505,12 @@ class OneTimePasswordApi
     /**
      * Operation otpSendPost
      *
-     * @param  \OpenAPI\Client\Model\OTP $otp OTP properties (required)
+     * @param  \TheSMSWorks\Client\Model\OTP $otp OTP properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\OTPResponse|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\OTPResponse|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function otpSendPost($otp, string $contentType = self::contentTypes['otpSendPost'][0])
     {
@@ -522,12 +521,12 @@ class OneTimePasswordApi
     /**
      * Operation otpSendPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\OTP $otp OTP properties (required)
+     * @param  \TheSMSWorks\Client\Model\OTP $otp OTP properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\OTPResponse|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\OTPResponse|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function otpSendPostWithHttpInfo($otp, string $contentType = self::contentTypes['otpSendPost'][0])
     {
@@ -568,13 +567,13 @@ class OneTimePasswordApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\OTPResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\OTPResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\OTPResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\OTPResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -586,22 +585,22 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\OTPResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\OTPResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -613,19 +612,19 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\OTPResponse';
+            $returnType = '\TheSMSWorks\Client\Model\OTPResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -652,13 +651,12 @@ class OneTimePasswordApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\OTPResponse',
+                        '\TheSMSWorks\Client\Model\OTPResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -666,7 +664,7 @@ class OneTimePasswordApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -679,7 +677,7 @@ class OneTimePasswordApi
     /**
      * Operation otpSendPostAsync
      *
-     * @param  \OpenAPI\Client\Model\OTP $otp OTP properties (required)
+     * @param  \TheSMSWorks\Client\Model\OTP $otp OTP properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -698,7 +696,7 @@ class OneTimePasswordApi
     /**
      * Operation otpSendPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\OTP $otp OTP properties (required)
+     * @param  \TheSMSWorks\Client\Model\OTP $otp OTP properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -706,7 +704,7 @@ class OneTimePasswordApi
      */
     public function otpSendPostAsyncWithHttpInfo($otp, string $contentType = self::contentTypes['otpSendPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\OTPResponse';
+        $returnType = '\TheSMSWorks\Client\Model\OTPResponse';
         $request = $this->otpSendPostRequest($otp, $contentType);
 
         return $this->client
@@ -748,7 +746,7 @@ class OneTimePasswordApi
     /**
      * Create request for operation 'otpSendPost'
      *
-     * @param  \OpenAPI\Client\Model\OTP $otp OTP properties (required)
+     * @param  \TheSMSWorks\Client\Model\OTP $otp OTP properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -777,7 +775,7 @@ class OneTimePasswordApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -804,7 +802,6 @@ class OneTimePasswordApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -844,12 +841,12 @@ class OneTimePasswordApi
     /**
      * Operation otpVerifyPost
      *
-     * @param  \OpenAPI\Client\Model\OTPVerify $passcode One-Time Password (required)
+     * @param  \TheSMSWorks\Client\Model\OTPVerify $passcode One-Time Password (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpVerifyPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\OTPVerifyResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\OTPVerifyResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function otpVerifyPost($passcode, string $contentType = self::contentTypes['otpVerifyPost'][0])
     {
@@ -860,12 +857,12 @@ class OneTimePasswordApi
     /**
      * Operation otpVerifyPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\OTPVerify $passcode One-Time Password (required)
+     * @param  \TheSMSWorks\Client\Model\OTPVerify $passcode One-Time Password (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpVerifyPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\OTPVerifyResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\OTPVerifyResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function otpVerifyPostWithHttpInfo($passcode, string $contentType = self::contentTypes['otpVerifyPost'][0])
     {
@@ -906,13 +903,13 @@ class OneTimePasswordApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\OTPVerifyResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\OTPVerifyResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\OTPVerifyResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\OTPVerifyResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -924,22 +921,22 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\OTPVerifyResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\OTPVerifyResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 404:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -951,22 +948,22 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -978,19 +975,19 @@ class OneTimePasswordApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\OTPVerifyResponse';
+            $returnType = '\TheSMSWorks\Client\Model\OTPVerifyResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1017,13 +1014,12 @@ class OneTimePasswordApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\OTPVerifyResponse',
+                        '\TheSMSWorks\Client\Model\OTPVerifyResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1031,7 +1027,7 @@ class OneTimePasswordApi
                 case 404:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1039,7 +1035,7 @@ class OneTimePasswordApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1052,7 +1048,7 @@ class OneTimePasswordApi
     /**
      * Operation otpVerifyPostAsync
      *
-     * @param  \OpenAPI\Client\Model\OTPVerify $passcode One-Time Password (required)
+     * @param  \TheSMSWorks\Client\Model\OTPVerify $passcode One-Time Password (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpVerifyPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1071,7 +1067,7 @@ class OneTimePasswordApi
     /**
      * Operation otpVerifyPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\OTPVerify $passcode One-Time Password (required)
+     * @param  \TheSMSWorks\Client\Model\OTPVerify $passcode One-Time Password (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpVerifyPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1079,7 +1075,7 @@ class OneTimePasswordApi
      */
     public function otpVerifyPostAsyncWithHttpInfo($passcode, string $contentType = self::contentTypes['otpVerifyPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\OTPVerifyResponse';
+        $returnType = '\TheSMSWorks\Client\Model\OTPVerifyResponse';
         $request = $this->otpVerifyPostRequest($passcode, $contentType);
 
         return $this->client
@@ -1121,7 +1117,7 @@ class OneTimePasswordApi
     /**
      * Create request for operation 'otpVerifyPost'
      *
-     * @param  \OpenAPI\Client\Model\OTPVerify $passcode One-Time Password (required)
+     * @param  \TheSMSWorks\Client\Model\OTPVerify $passcode One-Time Password (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['otpVerifyPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1150,7 +1146,7 @@ class OneTimePasswordApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1177,7 +1173,6 @@ class OneTimePasswordApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);

@@ -1,4 +1,4 @@
-# OpenAPI\Client\OneTimePasswordApi
+# TheSMSWorks\Client\OneTimePasswordApi
 
 All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operation defines another base path.
 
@@ -12,7 +12,7 @@ All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operati
 ## `otpMessageidGet()`
 
 ```php
-otpMessageidGet($messageid): \OpenAPI\Client\Model\OTPVerifyResponse
+otpMessageidGet($messageid): \TheSMSWorks\Client\Model\OTPVerifyResponse
 ```
 
 
@@ -27,12 +27,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\OneTimePasswordApi(
+$apiInstance = new TheSMSWorks\Client\Api\OneTimePasswordApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -56,7 +56,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\OTPVerifyResponse**](../Model/OTPVerifyResponse.md)
+[**\TheSMSWorks\Client\Model\OTPVerifyResponse**](../Model/OTPVerifyResponse.md)
 
 ### Authorization
 
@@ -74,7 +74,7 @@ try {
 ## `otpSendPost()`
 
 ```php
-otpSendPost($otp): \OpenAPI\Client\Model\OTPResponse
+otpSendPost($otp): \TheSMSWorks\Client\Model\OTPResponse
 ```
 
 
@@ -89,18 +89,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\OneTimePasswordApi(
+$apiInstance = new TheSMSWorks\Client\Api\OneTimePasswordApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$otp = new \OpenAPI\Client\Model\OTP(); // \OpenAPI\Client\Model\OTP | OTP properties
+$otp = new \TheSMSWorks\Client\Model\OTP(); // \TheSMSWorks\Client\Model\OTP | OTP properties
 
 try {
     $result = $apiInstance->otpSendPost($otp);
@@ -114,11 +114,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **otp** | [**\OpenAPI\Client\Model\OTP**](../Model/OTP.md)| OTP properties | |
+| **otp** | [**\TheSMSWorks\Client\Model\OTP**](../Model/OTP.md)| OTP properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\OTPResponse**](../Model/OTPResponse.md)
+[**\TheSMSWorks\Client\Model\OTPResponse**](../Model/OTPResponse.md)
 
 ### Authorization
 
@@ -136,7 +136,7 @@ try {
 ## `otpVerifyPost()`
 
 ```php
-otpVerifyPost($passcode): \OpenAPI\Client\Model\OTPVerifyResponse
+otpVerifyPost($passcode): \TheSMSWorks\Client\Model\OTPVerifyResponse
 ```
 
 
@@ -151,18 +151,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\OneTimePasswordApi(
+$apiInstance = new TheSMSWorks\Client\Api\OneTimePasswordApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$passcode = new \OpenAPI\Client\Model\OTPVerify(); // \OpenAPI\Client\Model\OTPVerify | One-Time Password
+$passcode = new \TheSMSWorks\Client\Model\OTPVerify(); // \TheSMSWorks\Client\Model\OTPVerify | One-Time Password
 
 try {
     $result = $apiInstance->otpVerifyPost($passcode);
@@ -176,11 +176,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **passcode** | [**\OpenAPI\Client\Model\OTPVerify**](../Model/OTPVerify.md)| One-Time Password | |
+| **passcode** | [**\TheSMSWorks\Client\Model\OTPVerify**](../Model/OTPVerify.md)| One-Time Password | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\OTPVerifyResponse**](../Model/OTPVerifyResponse.md)
+[**\TheSMSWorks\Client\Model\OTPVerifyResponse**](../Model/OTPVerifyResponse.md)
 
 ### Authorization
 

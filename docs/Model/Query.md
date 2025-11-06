@@ -14,6 +14,6 @@ Name | Type | Description | Notes
 **limit** | **float** | The maximum number of messages that you would like returned in this call. The default is 1000. | [optional]
 **skip** | **float** | The number of results you would like to ignore before returning messages. In combination with the &#39;limit&#39; parameter his can be used to page results, so that you can deal with a limited number in your logic at each time. | [optional]
 **unread** | **bool** | In queries for incoming messages (&#39;status&#39; is &#39;INCOMING&#39;), specify whether you explicitly want unread messages (true) or read messages (false). Omit this parameter in other circumstances. | [optional]
-**metadata** | [**\OpenAPI\Client\Model\QueryMetadata**](QueryMetadata.md) |  | [optional]
+**metadata** | [**\TheSMSWorks\Client\Model\QueryMetadata**](QueryMetadata.md) |  | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)

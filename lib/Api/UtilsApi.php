@@ -1,10 +1,11 @@
 <?php
+
 /**
  * UtilsApi
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -26,7 +27,7 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Api;
+namespace TheSMSWorks\Client\Api;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
@@ -35,16 +36,16 @@ use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Psr7\MultipartStream;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\RequestOptions;
-use OpenAPI\Client\ApiException;
-use OpenAPI\Client\Configuration;
-use OpenAPI\Client\HeaderSelector;
-use OpenAPI\Client\ObjectSerializer;
+use TheSMSWorks\Client\ApiException;
+use TheSMSWorks\Client\Configuration;
+use TheSMSWorks\Client\HeaderSelector;
+use TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * UtilsApi Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -80,7 +81,7 @@ class UtilsApi
         ],
     ];
 
-/**
+    /**
      * @param ClientInterface $client
      * @param Configuration   $config
      * @param HeaderSelector  $selector
@@ -132,9 +133,9 @@ class UtilsApi
      * @param  string $errorcode The code of the error you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['utilsErrorsErrorcodeGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function utilsErrorsErrorcodeGet($errorcode, string $contentType = self::contentTypes['utilsErrorsErrorcodeGet'][0])
     {
@@ -148,9 +149,9 @@ class UtilsApi
      * @param  string $errorcode The code of the error you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['utilsErrorsErrorcodeGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function utilsErrorsErrorcodeGetWithHttpInfo($errorcode, string $contentType = self::contentTypes['utilsErrorsErrorcodeGet'][0])
     {
@@ -191,13 +192,13 @@ class UtilsApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -209,19 +210,19 @@ class UtilsApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\ExtendedErrorModel';
+            $returnType = '\TheSMSWorks\Client\Model\ExtendedErrorModel';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -248,13 +249,12 @@ class UtilsApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -294,7 +294,7 @@ class UtilsApi
      */
     public function utilsErrorsErrorcodeGetAsyncWithHttpInfo($errorcode, string $contentType = self::contentTypes['utilsErrorsErrorcodeGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\ExtendedErrorModel';
+        $returnType = '\TheSMSWorks\Client\Model\ExtendedErrorModel';
         $request = $this->utilsErrorsErrorcodeGetRequest($errorcode, $contentType);
 
         return $this->client
@@ -373,7 +373,7 @@ class UtilsApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -393,7 +393,6 @@ class UtilsApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -435,9 +434,9 @@ class UtilsApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['utilsTestGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\TestResponse|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\TestResponse|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function utilsTestGet(string $contentType = self::contentTypes['utilsTestGet'][0])
     {
@@ -450,9 +449,9 @@ class UtilsApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['utilsTestGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\TestResponse|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\TestResponse|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function utilsTestGetWithHttpInfo(string $contentType = self::contentTypes['utilsTestGet'][0])
     {
@@ -493,13 +492,13 @@ class UtilsApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\TestResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\TestResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\TestResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\TestResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -511,22 +510,22 @@ class UtilsApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\TestResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\TestResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -538,19 +537,19 @@ class UtilsApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\TestResponse';
+            $returnType = '\TheSMSWorks\Client\Model\TestResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -577,13 +576,12 @@ class UtilsApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\TestResponse',
+                        '\TheSMSWorks\Client\Model\TestResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -591,7 +589,7 @@ class UtilsApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -629,7 +627,7 @@ class UtilsApi
      */
     public function utilsTestGetAsyncWithHttpInfo(string $contentType = self::contentTypes['utilsTestGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\TestResponse';
+        $returnType = '\TheSMSWorks\Client\Model\TestResponse';
         $request = $this->utilsTestGetRequest($contentType);
 
         return $this->client
@@ -692,7 +690,7 @@ class UtilsApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -712,7 +710,6 @@ class UtilsApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);

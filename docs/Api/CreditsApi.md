@@ -1,4 +1,4 @@
-# OpenAPI\Client\CreditsApi
+# TheSMSWorks\Client\CreditsApi
 
 All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operation defines another base path.
 
@@ -10,7 +10,7 @@ All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operati
 ## `creditsBalanceGet()`
 
 ```php
-creditsBalanceGet(): \OpenAPI\Client\Model\CreditsResponse
+creditsBalanceGet(): \TheSMSWorks\Client\Model\CreditsResponse
 ```
 
 
@@ -25,12 +25,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\CreditsApi(
+$apiInstance = new TheSMSWorks\Client\Api\CreditsApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -51,7 +51,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**\OpenAPI\Client\Model\CreditsResponse**](../Model/CreditsResponse.md)
+[**\TheSMSWorks\Client\Model\CreditsResponse**](../Model/CreditsResponse.md)
 
 ### Authorization
 

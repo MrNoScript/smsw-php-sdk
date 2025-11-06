@@ -1,10 +1,11 @@
 <?php
+
 /**
  * BatchMessagesApi
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -26,7 +27,7 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Api;
+namespace TheSMSWorks\Client\Api;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
@@ -35,16 +36,16 @@ use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Psr7\MultipartStream;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\RequestOptions;
-use OpenAPI\Client\ApiException;
-use OpenAPI\Client\Configuration;
-use OpenAPI\Client\HeaderSelector;
-use OpenAPI\Client\ObjectSerializer;
+use TheSMSWorks\Client\ApiException;
+use TheSMSWorks\Client\Configuration;
+use TheSMSWorks\Client\HeaderSelector;
+use TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * BatchMessagesApi Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -89,7 +90,7 @@ class BatchMessagesApi
         ],
     ];
 
-/**
+    /**
      * @param ClientInterface $client
      * @param Configuration   $config
      * @param HeaderSelector  $selector
@@ -141,9 +142,9 @@ class BatchMessagesApi
      * @param  object $messages An array of messages (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchAnyPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\BatchMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\BatchMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function batchAnyPost($messages, string $contentType = self::contentTypes['batchAnyPost'][0])
     {
@@ -157,9 +158,9 @@ class BatchMessagesApi
      * @param  object $messages An array of messages (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchAnyPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\BatchMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\BatchMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function batchAnyPostWithHttpInfo($messages, string $contentType = self::contentTypes['batchAnyPost'][0])
     {
@@ -200,13 +201,13 @@ class BatchMessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\BatchMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\BatchMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\BatchMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\BatchMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -218,22 +219,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\BatchMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\BatchMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 402:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -245,22 +246,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -272,19 +273,19 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\BatchMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\BatchMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -311,13 +312,12 @@ class BatchMessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\BatchMessageResponse',
+                        '\TheSMSWorks\Client\Model\BatchMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -325,7 +325,7 @@ class BatchMessagesApi
                 case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -333,7 +333,7 @@ class BatchMessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -373,7 +373,7 @@ class BatchMessagesApi
      */
     public function batchAnyPostAsyncWithHttpInfo($messages, string $contentType = self::contentTypes['batchAnyPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\BatchMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\BatchMessageResponse';
         $request = $this->batchAnyPostRequest($messages, $contentType);
 
         return $this->client
@@ -444,7 +444,7 @@ class BatchMessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -471,7 +471,6 @@ class BatchMessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -514,9 +513,9 @@ class BatchMessagesApi
      * @param  string $batchid The ID of the batch you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchBatchidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function batchBatchidGet($batchid, string $contentType = self::contentTypes['batchBatchidGet'][0])
     {
@@ -530,9 +529,9 @@ class BatchMessagesApi
      * @param  string $batchid The ID of the batch you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchBatchidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function batchBatchidGetWithHttpInfo($batchid, string $contentType = self::contentTypes['batchBatchidGet'][0])
     {
@@ -573,13 +572,13 @@ class BatchMessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\MessageResponse[]' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\MessageResponse[]' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\MessageResponse[]' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\MessageResponse[]' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -591,22 +590,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\MessageResponse[]', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\MessageResponse[]', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 404:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -618,22 +617,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -645,19 +644,19 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+            $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -684,13 +683,12 @@ class BatchMessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\MessageResponse[]',
+                        '\TheSMSWorks\Client\Model\MessageResponse[]',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -698,7 +696,7 @@ class BatchMessagesApi
                 case 404:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -706,7 +704,7 @@ class BatchMessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -746,7 +744,7 @@ class BatchMessagesApi
      */
     public function batchBatchidGetAsyncWithHttpInfo($batchid, string $contentType = self::contentTypes['batchBatchidGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+        $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
         $request = $this->batchBatchidGetRequest($batchid, $contentType);
 
         return $this->client
@@ -825,7 +823,7 @@ class BatchMessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -845,7 +843,6 @@ class BatchMessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -885,12 +882,12 @@ class BatchMessagesApi
     /**
      * Operation batchSchedulePost
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSchedulePost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\ScheduledBatchResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\ScheduledBatchResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function batchSchedulePost($sms_message, string $contentType = self::contentTypes['batchSchedulePost'][0])
     {
@@ -901,12 +898,12 @@ class BatchMessagesApi
     /**
      * Operation batchSchedulePostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSchedulePost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\ScheduledBatchResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\ScheduledBatchResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function batchSchedulePostWithHttpInfo($sms_message, string $contentType = self::contentTypes['batchSchedulePost'][0])
     {
@@ -947,13 +944,13 @@ class BatchMessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\ScheduledBatchResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ScheduledBatchResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ScheduledBatchResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ScheduledBatchResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -965,22 +962,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ScheduledBatchResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ScheduledBatchResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 402:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -992,22 +989,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1019,19 +1016,19 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\ScheduledBatchResponse';
+            $returnType = '\TheSMSWorks\Client\Model\ScheduledBatchResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1058,13 +1055,12 @@ class BatchMessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ScheduledBatchResponse',
+                        '\TheSMSWorks\Client\Model\ScheduledBatchResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1072,7 +1068,7 @@ class BatchMessagesApi
                 case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1080,7 +1076,7 @@ class BatchMessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1093,7 +1089,7 @@ class BatchMessagesApi
     /**
      * Operation batchSchedulePostAsync
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1112,7 +1108,7 @@ class BatchMessagesApi
     /**
      * Operation batchSchedulePostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1120,7 +1116,7 @@ class BatchMessagesApi
      */
     public function batchSchedulePostAsyncWithHttpInfo($sms_message, string $contentType = self::contentTypes['batchSchedulePost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\ScheduledBatchResponse';
+        $returnType = '\TheSMSWorks\Client\Model\ScheduledBatchResponse';
         $request = $this->batchSchedulePostRequest($sms_message, $contentType);
 
         return $this->client
@@ -1162,7 +1158,7 @@ class BatchMessagesApi
     /**
      * Create request for operation 'batchSchedulePost'
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1191,7 +1187,7 @@ class BatchMessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1218,7 +1214,6 @@ class BatchMessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -1258,12 +1253,12 @@ class BatchMessagesApi
     /**
      * Operation batchSendPost
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\BatchMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\BatchMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function batchSendPost($sms_message, string $contentType = self::contentTypes['batchSendPost'][0])
     {
@@ -1274,12 +1269,12 @@ class BatchMessagesApi
     /**
      * Operation batchSendPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\BatchMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\BatchMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function batchSendPostWithHttpInfo($sms_message, string $contentType = self::contentTypes['batchSendPost'][0])
     {
@@ -1320,13 +1315,13 @@ class BatchMessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\BatchMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\BatchMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\BatchMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\BatchMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1338,22 +1333,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\BatchMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\BatchMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 402:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1365,22 +1360,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1392,19 +1387,19 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\BatchMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\BatchMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1431,13 +1426,12 @@ class BatchMessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\BatchMessageResponse',
+                        '\TheSMSWorks\Client\Model\BatchMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1445,7 +1439,7 @@ class BatchMessagesApi
                 case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1453,7 +1447,7 @@ class BatchMessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1466,7 +1460,7 @@ class BatchMessagesApi
     /**
      * Operation batchSendPostAsync
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1485,7 +1479,7 @@ class BatchMessagesApi
     /**
      * Operation batchSendPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1493,7 +1487,7 @@ class BatchMessagesApi
      */
     public function batchSendPostAsyncWithHttpInfo($sms_message, string $contentType = self::contentTypes['batchSendPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\BatchMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\BatchMessageResponse';
         $request = $this->batchSendPostRequest($sms_message, $contentType);
 
         return $this->client
@@ -1535,7 +1529,7 @@ class BatchMessagesApi
     /**
      * Create request for operation 'batchSendPost'
      *
-     * @param  \OpenAPI\Client\Model\BatchMessage $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\BatchMessage $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1564,7 +1558,7 @@ class BatchMessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1591,7 +1585,6 @@ class BatchMessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -1634,9 +1627,9 @@ class BatchMessagesApi
      * @param  string $batchid The ID of the batch you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchesScheduleBatchidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\CancelledMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\CancelledMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function batchesScheduleBatchidDelete($batchid, string $contentType = self::contentTypes['batchesScheduleBatchidDelete'][0])
     {
@@ -1650,9 +1643,9 @@ class BatchMessagesApi
      * @param  string $batchid The ID of the batch you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['batchesScheduleBatchidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\CancelledMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\CancelledMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function batchesScheduleBatchidDeleteWithHttpInfo($batchid, string $contentType = self::contentTypes['batchesScheduleBatchidDelete'][0])
     {
@@ -1693,13 +1686,13 @@ class BatchMessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\CancelledMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\CancelledMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\CancelledMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\CancelledMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1711,22 +1704,22 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\CancelledMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\CancelledMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1738,19 +1731,19 @@ class BatchMessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\CancelledMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\CancelledMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1777,13 +1770,12 @@ class BatchMessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\CancelledMessageResponse',
+                        '\TheSMSWorks\Client\Model\CancelledMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1791,7 +1783,7 @@ class BatchMessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1831,7 +1823,7 @@ class BatchMessagesApi
      */
     public function batchesScheduleBatchidDeleteAsyncWithHttpInfo($batchid, string $contentType = self::contentTypes['batchesScheduleBatchidDelete'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\CancelledMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\CancelledMessageResponse';
         $request = $this->batchesScheduleBatchidDeleteRequest($batchid, $contentType);
 
         return $this->client
@@ -1910,7 +1902,7 @@ class BatchMessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1930,7 +1922,6 @@ class BatchMessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);

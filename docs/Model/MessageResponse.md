@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 **customerid** | **string** |  |
 **deliveryreporturl** | **string** |  | [optional]
 **destination** | **float** |  |
-**failurereason** | [**\OpenAPI\Client\Model\MessageResponseFailurereason**](MessageResponseFailurereason.md) |  | [optional]
+**failurereason** | [**\TheSMSWorks\Client\Model\MessageResponseFailurereason**](MessageResponseFailurereason.md) |  | [optional]
 **id** | **string** |  | [optional]
 **identifier** | **string** |  | [optional]
 **keyword** | **string** |  | [optional]

@@ -1,10 +1,11 @@
 <?php
+
 /**
  * CreditsApi
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -26,7 +27,7 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Api;
+namespace TheSMSWorks\Client\Api;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
@@ -35,16 +36,16 @@ use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Psr7\MultipartStream;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\RequestOptions;
-use OpenAPI\Client\ApiException;
-use OpenAPI\Client\Configuration;
-use OpenAPI\Client\HeaderSelector;
-use OpenAPI\Client\ObjectSerializer;
+use TheSMSWorks\Client\ApiException;
+use TheSMSWorks\Client\Configuration;
+use TheSMSWorks\Client\HeaderSelector;
+use TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * CreditsApi Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -77,7 +78,7 @@ class CreditsApi
         ],
     ];
 
-/**
+    /**
      * @param ClientInterface $client
      * @param Configuration   $config
      * @param HeaderSelector  $selector
@@ -128,9 +129,9 @@ class CreditsApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['creditsBalanceGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\CreditsResponse|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\CreditsResponse|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function creditsBalanceGet(string $contentType = self::contentTypes['creditsBalanceGet'][0])
     {
@@ -143,9 +144,9 @@ class CreditsApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['creditsBalanceGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\CreditsResponse|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\CreditsResponse|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function creditsBalanceGetWithHttpInfo(string $contentType = self::contentTypes['creditsBalanceGet'][0])
     {
@@ -186,13 +187,13 @@ class CreditsApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\CreditsResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\CreditsResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\CreditsResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\CreditsResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -204,22 +205,22 @@ class CreditsApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\CreditsResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\CreditsResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -231,19 +232,19 @@ class CreditsApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\CreditsResponse';
+            $returnType = '\TheSMSWorks\Client\Model\CreditsResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -270,13 +271,12 @@ class CreditsApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\CreditsResponse',
+                        '\TheSMSWorks\Client\Model\CreditsResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -284,7 +284,7 @@ class CreditsApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -322,7 +322,7 @@ class CreditsApi
      */
     public function creditsBalanceGetAsyncWithHttpInfo(string $contentType = self::contentTypes['creditsBalanceGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\CreditsResponse';
+        $returnType = '\TheSMSWorks\Client\Model\CreditsResponse';
         $request = $this->creditsBalanceGetRequest($contentType);
 
         return $this->client
@@ -385,7 +385,7 @@ class CreditsApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -405,7 +405,6 @@ class CreditsApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);

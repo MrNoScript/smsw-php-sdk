@@ -1,4 +1,4 @@
-# OpenAPI\Client\MessagesApi
+# TheSMSWorks\Client\MessagesApi
 
 All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operation defines another base path.
 
@@ -19,7 +19,7 @@ All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operati
 ## `messageSchedulePost()`
 
 ```php
-messageSchedulePost($sms_message): \OpenAPI\Client\Model\ScheduledMessageResponse[]
+messageSchedulePost($sms_message): \TheSMSWorks\Client\Model\ScheduledMessageResponse[]
 ```
 
 
@@ -34,18 +34,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$sms_message = new \OpenAPI\Client\Model\Message(); // \OpenAPI\Client\Model\Message | Message properties
+$sms_message = new \TheSMSWorks\Client\Model\Message(); // \TheSMSWorks\Client\Model\Message | Message properties
 
 try {
     $result = $apiInstance->messageSchedulePost($sms_message);
@@ -59,11 +59,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sms_message** | [**\OpenAPI\Client\Model\Message**](../Model/Message.md)| Message properties | |
+| **sms_message** | [**\TheSMSWorks\Client\Model\Message**](../Model/Message.md)| Message properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\ScheduledMessageResponse[]**](../Model/ScheduledMessageResponse.md)
+[**\TheSMSWorks\Client\Model\ScheduledMessageResponse[]**](../Model/ScheduledMessageResponse.md)
 
 ### Authorization
 
@@ -81,7 +81,7 @@ try {
 ## `messageSendPost()`
 
 ```php
-messageSendPost($sms_message): \OpenAPI\Client\Model\SendMessageResponse
+messageSendPost($sms_message): \TheSMSWorks\Client\Model\SendMessageResponse
 ```
 
 
@@ -96,18 +96,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$sms_message = new \OpenAPI\Client\Model\Message(); // \OpenAPI\Client\Model\Message | Message properties
+$sms_message = new \TheSMSWorks\Client\Model\Message(); // \TheSMSWorks\Client\Model\Message | Message properties
 
 try {
     $result = $apiInstance->messageSendPost($sms_message);
@@ -121,11 +121,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sms_message** | [**\OpenAPI\Client\Model\Message**](../Model/Message.md)| Message properties | |
+| **sms_message** | [**\TheSMSWorks\Client\Model\Message**](../Model/Message.md)| Message properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\SendMessageResponse**](../Model/SendMessageResponse.md)
+[**\TheSMSWorks\Client\Model\SendMessageResponse**](../Model/SendMessageResponse.md)
 
 ### Authorization
 
@@ -143,7 +143,7 @@ try {
 ## `messagesFailedPost()`
 
 ```php
-messagesFailedPost($query): \OpenAPI\Client\Model\MessageResponse[]
+messagesFailedPost($query): \TheSMSWorks\Client\Model\MessageResponse[]
 ```
 
 
@@ -158,18 +158,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$query = new \OpenAPI\Client\Model\Query(); // \OpenAPI\Client\Model\Query
+$query = new \TheSMSWorks\Client\Model\Query(); // \TheSMSWorks\Client\Model\Query
 
 try {
     $result = $apiInstance->messagesFailedPost($query);
@@ -183,11 +183,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **query** | [**\OpenAPI\Client\Model\Query**](../Model/Query.md)|  | |
+| **query** | [**\TheSMSWorks\Client\Model\Query**](../Model/Query.md)|  | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
+[**\TheSMSWorks\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
 
 ### Authorization
 
@@ -205,7 +205,7 @@ try {
 ## `messagesInboxPost()`
 
 ```php
-messagesInboxPost($query): \OpenAPI\Client\Model\MessageResponse[]
+messagesInboxPost($query): \TheSMSWorks\Client\Model\MessageResponse[]
 ```
 
 
@@ -220,18 +220,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$query = new \OpenAPI\Client\Model\Query(); // \OpenAPI\Client\Model\Query
+$query = new \TheSMSWorks\Client\Model\Query(); // \TheSMSWorks\Client\Model\Query
 
 try {
     $result = $apiInstance->messagesInboxPost($query);
@@ -245,11 +245,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **query** | [**\OpenAPI\Client\Model\Query**](../Model/Query.md)|  | |
+| **query** | [**\TheSMSWorks\Client\Model\Query**](../Model/Query.md)|  | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
+[**\TheSMSWorks\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
 
 ### Authorization
 
@@ -267,7 +267,7 @@ try {
 ## `messagesMessageidDelete()`
 
 ```php
-messagesMessageidDelete($messageid): \OpenAPI\Client\Model\DeletedMessageResponse
+messagesMessageidDelete($messageid): \TheSMSWorks\Client\Model\DeletedMessageResponse
 ```
 
 
@@ -282,12 +282,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -311,7 +311,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\DeletedMessageResponse**](../Model/DeletedMessageResponse.md)
+[**\TheSMSWorks\Client\Model\DeletedMessageResponse**](../Model/DeletedMessageResponse.md)
 
 ### Authorization
 
@@ -329,7 +329,7 @@ try {
 ## `messagesMessageidGet()`
 
 ```php
-messagesMessageidGet($messageid): \OpenAPI\Client\Model\MessageResponse
+messagesMessageidGet($messageid): \TheSMSWorks\Client\Model\MessageResponse
 ```
 
 
@@ -344,12 +344,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -373,7 +373,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\MessageResponse**](../Model/MessageResponse.md)
+[**\TheSMSWorks\Client\Model\MessageResponse**](../Model/MessageResponse.md)
 
 ### Authorization
 
@@ -391,7 +391,7 @@ try {
 ## `messagesPost()`
 
 ```php
-messagesPost($query): \OpenAPI\Client\Model\MessageResponse[]
+messagesPost($query): \TheSMSWorks\Client\Model\MessageResponse[]
 ```
 
 
@@ -406,18 +406,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$query = new \OpenAPI\Client\Model\Query(); // \OpenAPI\Client\Model\Query
+$query = new \TheSMSWorks\Client\Model\Query(); // \TheSMSWorks\Client\Model\Query
 
 try {
     $result = $apiInstance->messagesPost($query);
@@ -431,11 +431,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **query** | [**\OpenAPI\Client\Model\Query**](../Model/Query.md)|  | |
+| **query** | [**\TheSMSWorks\Client\Model\Query**](../Model/Query.md)|  | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
+[**\TheSMSWorks\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
 
 ### Authorization
 
@@ -453,7 +453,7 @@ try {
 ## `messagesScheduleGet()`
 
 ```php
-messagesScheduleGet(): \OpenAPI\Client\Model\ScheduledMessagesResponse
+messagesScheduleGet(): \TheSMSWorks\Client\Model\ScheduledMessagesResponse
 ```
 
 
@@ -468,12 +468,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -494,7 +494,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**\OpenAPI\Client\Model\ScheduledMessagesResponse**](../Model/ScheduledMessagesResponse.md)
+[**\TheSMSWorks\Client\Model\ScheduledMessagesResponse**](../Model/ScheduledMessagesResponse.md)
 
 ### Authorization
 
@@ -512,7 +512,7 @@ This endpoint does not need any parameter.
 ## `messagesScheduleMessageidDelete()`
 
 ```php
-messagesScheduleMessageidDelete($messageid): \OpenAPI\Client\Model\CancelledMessageResponse
+messagesScheduleMessageidDelete($messageid): \TheSMSWorks\Client\Model\CancelledMessageResponse
 ```
 
 
@@ -527,12 +527,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -556,7 +556,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\CancelledMessageResponse**](../Model/CancelledMessageResponse.md)
+[**\TheSMSWorks\Client\Model\CancelledMessageResponse**](../Model/CancelledMessageResponse.md)
 
 ### Authorization
 
@@ -574,7 +574,7 @@ try {
 ## `sendFlashMessage()`
 
 ```php
-sendFlashMessage($sms_message): \OpenAPI\Client\Model\SendMessageResponse
+sendFlashMessage($sms_message): \TheSMSWorks\Client\Model\SendMessageResponse
 ```
 
 
@@ -589,18 +589,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\MessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\MessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$sms_message = new \OpenAPI\Client\Model\Message(); // \OpenAPI\Client\Model\Message | Message properties
+$sms_message = new \TheSMSWorks\Client\Model\Message(); // \TheSMSWorks\Client\Model\Message | Message properties
 
 try {
     $result = $apiInstance->sendFlashMessage($sms_message);
@@ -614,11 +614,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sms_message** | [**\OpenAPI\Client\Model\Message**](../Model/Message.md)| Message properties | |
+| **sms_message** | [**\TheSMSWorks\Client\Model\Message**](../Model/Message.md)| Message properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\SendMessageResponse**](../Model/SendMessageResponse.md)
+[**\TheSMSWorks\Client\Model\SendMessageResponse**](../Model/SendMessageResponse.md)
 
 ### Authorization
 

@@ -1,4 +1,4 @@
-# OpenAPI\Client\BatchMessagesApi
+# TheSMSWorks\Client\BatchMessagesApi
 
 All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operation defines another base path.
 
@@ -14,7 +14,7 @@ All URIs are relative to https://api.thesmsworks.co.uk/v1, except if the operati
 ## `batchAnyPost()`
 
 ```php
-batchAnyPost($messages): \OpenAPI\Client\Model\BatchMessageResponse
+batchAnyPost($messages): \TheSMSWorks\Client\Model\BatchMessageResponse
 ```
 
 
@@ -29,12 +29,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\BatchMessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\BatchMessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -58,7 +58,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\BatchMessageResponse**](../Model/BatchMessageResponse.md)
+[**\TheSMSWorks\Client\Model\BatchMessageResponse**](../Model/BatchMessageResponse.md)
 
 ### Authorization
 
@@ -76,7 +76,7 @@ try {
 ## `batchBatchidGet()`
 
 ```php
-batchBatchidGet($batchid): \OpenAPI\Client\Model\MessageResponse[]
+batchBatchidGet($batchid): \TheSMSWorks\Client\Model\MessageResponse[]
 ```
 
 
@@ -91,12 +91,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\BatchMessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\BatchMessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -120,7 +120,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
+[**\TheSMSWorks\Client\Model\MessageResponse[]**](../Model/MessageResponse.md)
 
 ### Authorization
 
@@ -138,7 +138,7 @@ try {
 ## `batchSchedulePost()`
 
 ```php
-batchSchedulePost($sms_message): \OpenAPI\Client\Model\ScheduledBatchResponse
+batchSchedulePost($sms_message): \TheSMSWorks\Client\Model\ScheduledBatchResponse
 ```
 
 
@@ -153,18 +153,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\BatchMessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\BatchMessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$sms_message = new \OpenAPI\Client\Model\BatchMessage(); // \OpenAPI\Client\Model\BatchMessage | Message properties
+$sms_message = new \TheSMSWorks\Client\Model\BatchMessage(); // \TheSMSWorks\Client\Model\BatchMessage | Message properties
 
 try {
     $result = $apiInstance->batchSchedulePost($sms_message);
@@ -178,11 +178,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sms_message** | [**\OpenAPI\Client\Model\BatchMessage**](../Model/BatchMessage.md)| Message properties | |
+| **sms_message** | [**\TheSMSWorks\Client\Model\BatchMessage**](../Model/BatchMessage.md)| Message properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\ScheduledBatchResponse**](../Model/ScheduledBatchResponse.md)
+[**\TheSMSWorks\Client\Model\ScheduledBatchResponse**](../Model/ScheduledBatchResponse.md)
 
 ### Authorization
 
@@ -200,7 +200,7 @@ try {
 ## `batchSendPost()`
 
 ```php
-batchSendPost($sms_message): \OpenAPI\Client\Model\BatchMessageResponse
+batchSendPost($sms_message): \TheSMSWorks\Client\Model\BatchMessageResponse
 ```
 
 
@@ -215,18 +215,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\BatchMessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\BatchMessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
-$sms_message = new \OpenAPI\Client\Model\BatchMessage(); // \OpenAPI\Client\Model\BatchMessage | Message properties
+$sms_message = new \TheSMSWorks\Client\Model\BatchMessage(); // \TheSMSWorks\Client\Model\BatchMessage | Message properties
 
 try {
     $result = $apiInstance->batchSendPost($sms_message);
@@ -240,11 +240,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sms_message** | [**\OpenAPI\Client\Model\BatchMessage**](../Model/BatchMessage.md)| Message properties | |
+| **sms_message** | [**\TheSMSWorks\Client\Model\BatchMessage**](../Model/BatchMessage.md)| Message properties | |
 
 ### Return type
 
-[**\OpenAPI\Client\Model\BatchMessageResponse**](../Model/BatchMessageResponse.md)
+[**\TheSMSWorks\Client\Model\BatchMessageResponse**](../Model/BatchMessageResponse.md)
 
 ### Authorization
 
@@ -262,7 +262,7 @@ try {
 ## `batchesScheduleBatchidDelete()`
 
 ```php
-batchesScheduleBatchidDelete($batchid): \OpenAPI\Client\Model\CancelledMessageResponse
+batchesScheduleBatchidDelete($batchid): \TheSMSWorks\Client\Model\CancelledMessageResponse
 ```
 
 
@@ -277,12 +277,12 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 // Configure API key authorization: JWT
-$config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
+$config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKey('Authorization', 'YOUR_API_KEY');
 // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-// $config = OpenAPI\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
+// $config = TheSMSWorks\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('Authorization', 'Bearer');
 
 
-$apiInstance = new OpenAPI\Client\Api\BatchMessagesApi(
+$apiInstance = new TheSMSWorks\Client\Api\BatchMessagesApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
@@ -306,7 +306,7 @@ try {
 
 ### Return type
 
-[**\OpenAPI\Client\Model\CancelledMessageResponse**](../Model/CancelledMessageResponse.md)
+[**\TheSMSWorks\Client\Model\CancelledMessageResponse**](../Model/CancelledMessageResponse.md)
 
 ### Authorization
 

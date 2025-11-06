@@ -1,11 +1,12 @@
 <?php
+
 /**
  * MessageResponseFailurereasonTest
  *
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -27,7 +28,7 @@
  * Please update the test case below to test the model.
  */
 
-namespace OpenAPI\Client\Test\Model;
+namespace TheSMSWorks\Client\Test\Model;
 
 use PHPUnit\Framework\TestCase;
 
@@ -36,7 +37,7 @@ use PHPUnit\Framework\TestCase;
  *
  * @category    Class
  * @description MessageResponseFailurereason
- * @package     OpenAPI\Client
+ * @package     TheSMSWorks\Client
  * @author      OpenAPI Generator team
  * @link        https://openapi-generator.tech
  */
@@ -46,30 +47,22 @@ class MessageResponseFailurereasonTest extends TestCase
     /**
      * Setup before running any test case
      */
-    public static function setUpBeforeClass(): void
-    {
-    }
+    public static function setUpBeforeClass(): void {}
 
     /**
      * Setup before running each test case
      */
-    public function setUp(): void
-    {
-    }
+    public function setUp(): void {}
 
     /**
      * Clean up after running each test case
      */
-    public function tearDown(): void
-    {
-    }
+    public function tearDown(): void {}
 
     /**
      * Clean up after running all test cases
      */
-    public static function tearDownAfterClass(): void
-    {
-    }
+    public static function tearDownAfterClass(): void {}
 
     /**
      * Test "MessageResponseFailurereason"

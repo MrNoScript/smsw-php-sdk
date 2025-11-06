@@ -1,10 +1,11 @@
 <?php
+
 /**
  * MessagesApi
  * PHP version 7.4
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -26,7 +27,7 @@
  * Do not edit the class manually.
  */
 
-namespace OpenAPI\Client\Api;
+namespace TheSMSWorks\Client\Api;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
@@ -35,16 +36,16 @@ use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Psr7\MultipartStream;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\RequestOptions;
-use OpenAPI\Client\ApiException;
-use OpenAPI\Client\Configuration;
-use OpenAPI\Client\HeaderSelector;
-use OpenAPI\Client\ObjectSerializer;
+use TheSMSWorks\Client\ApiException;
+use TheSMSWorks\Client\Configuration;
+use TheSMSWorks\Client\HeaderSelector;
+use TheSMSWorks\Client\ObjectSerializer;
 
 /**
  * MessagesApi Class Doc Comment
  *
  * @category Class
- * @package  OpenAPI\Client
+ * @package  TheSMSWorks\Client
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  */
@@ -104,7 +105,7 @@ class MessagesApi
         ],
     ];
 
-/**
+    /**
      * @param ClientInterface $client
      * @param Configuration   $config
      * @param HeaderSelector  $selector
@@ -153,12 +154,12 @@ class MessagesApi
     /**
      * Operation messageSchedulePost
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSchedulePost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\ScheduledMessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\ScheduledMessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messageSchedulePost($sms_message, string $contentType = self::contentTypes['messageSchedulePost'][0])
     {
@@ -169,12 +170,12 @@ class MessagesApi
     /**
      * Operation messageSchedulePostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSchedulePost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\ScheduledMessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\ScheduledMessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messageSchedulePostWithHttpInfo($sms_message, string $contentType = self::contentTypes['messageSchedulePost'][0])
     {
@@ -215,13 +216,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\ScheduledMessageResponse[]' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ScheduledMessageResponse[]' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ScheduledMessageResponse[]' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ScheduledMessageResponse[]' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -233,22 +234,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ScheduledMessageResponse[]', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ScheduledMessageResponse[]', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -260,19 +261,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\ScheduledMessageResponse[]';
+            $returnType = '\TheSMSWorks\Client\Model\ScheduledMessageResponse[]';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -299,13 +300,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ScheduledMessageResponse[]',
+                        '\TheSMSWorks\Client\Model\ScheduledMessageResponse[]',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -313,7 +313,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -326,7 +326,7 @@ class MessagesApi
     /**
      * Operation messageSchedulePostAsync
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -345,7 +345,7 @@ class MessagesApi
     /**
      * Operation messageSchedulePostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -353,7 +353,7 @@ class MessagesApi
      */
     public function messageSchedulePostAsyncWithHttpInfo($sms_message, string $contentType = self::contentTypes['messageSchedulePost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\ScheduledMessageResponse[]';
+        $returnType = '\TheSMSWorks\Client\Model\ScheduledMessageResponse[]';
         $request = $this->messageSchedulePostRequest($sms_message, $contentType);
 
         return $this->client
@@ -395,7 +395,7 @@ class MessagesApi
     /**
      * Create request for operation 'messageSchedulePost'
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSchedulePost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -424,7 +424,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -451,7 +451,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -491,12 +490,12 @@ class MessagesApi
     /**
      * Operation messageSendPost
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\SendMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\SendMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messageSendPost($sms_message, string $contentType = self::contentTypes['messageSendPost'][0])
     {
@@ -507,12 +506,12 @@ class MessagesApi
     /**
      * Operation messageSendPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSendPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\SendMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\SendMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messageSendPostWithHttpInfo($sms_message, string $contentType = self::contentTypes['messageSendPost'][0])
     {
@@ -553,13 +552,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\SendMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\SendMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\SendMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\SendMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -571,22 +570,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\SendMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\SendMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 402:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -598,22 +597,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -625,19 +624,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\SendMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\SendMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -664,13 +663,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\SendMessageResponse',
+                        '\TheSMSWorks\Client\Model\SendMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -678,7 +676,7 @@ class MessagesApi
                 case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -686,7 +684,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -699,7 +697,7 @@ class MessagesApi
     /**
      * Operation messageSendPostAsync
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -718,7 +716,7 @@ class MessagesApi
     /**
      * Operation messageSendPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -726,7 +724,7 @@ class MessagesApi
      */
     public function messageSendPostAsyncWithHttpInfo($sms_message, string $contentType = self::contentTypes['messageSendPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\SendMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\SendMessageResponse';
         $request = $this->messageSendPostRequest($sms_message, $contentType);
 
         return $this->client
@@ -768,7 +766,7 @@ class MessagesApi
     /**
      * Create request for operation 'messageSendPost'
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messageSendPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -797,7 +795,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -824,7 +822,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -864,12 +861,12 @@ class MessagesApi
     /**
      * Operation messagesFailedPost
      *
-     * @param  \OpenAPI\Client\Model\Query $query query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesFailedPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messagesFailedPost($query, string $contentType = self::contentTypes['messagesFailedPost'][0])
     {
@@ -880,12 +877,12 @@ class MessagesApi
     /**
      * Operation messagesFailedPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesFailedPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesFailedPostWithHttpInfo($query, string $contentType = self::contentTypes['messagesFailedPost'][0])
     {
@@ -926,13 +923,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\MessageResponse[]' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\MessageResponse[]' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\MessageResponse[]' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\MessageResponse[]' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -944,22 +941,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\MessageResponse[]', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\MessageResponse[]', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -971,19 +968,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+            $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1010,13 +1007,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\MessageResponse[]',
+                        '\TheSMSWorks\Client\Model\MessageResponse[]',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1024,7 +1020,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1037,7 +1033,7 @@ class MessagesApi
     /**
      * Operation messagesFailedPostAsync
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesFailedPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1056,7 +1052,7 @@ class MessagesApi
     /**
      * Operation messagesFailedPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesFailedPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1064,7 +1060,7 @@ class MessagesApi
      */
     public function messagesFailedPostAsyncWithHttpInfo($query, string $contentType = self::contentTypes['messagesFailedPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+        $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
         $request = $this->messagesFailedPostRequest($query, $contentType);
 
         return $this->client
@@ -1106,7 +1102,7 @@ class MessagesApi
     /**
      * Create request for operation 'messagesFailedPost'
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesFailedPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1135,7 +1131,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1162,7 +1158,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -1202,12 +1197,12 @@ class MessagesApi
     /**
      * Operation messagesInboxPost
      *
-     * @param  \OpenAPI\Client\Model\Query $query query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesInboxPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messagesInboxPost($query, string $contentType = self::contentTypes['messagesInboxPost'][0])
     {
@@ -1218,12 +1213,12 @@ class MessagesApi
     /**
      * Operation messagesInboxPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesInboxPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesInboxPostWithHttpInfo($query, string $contentType = self::contentTypes['messagesInboxPost'][0])
     {
@@ -1264,13 +1259,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\MessageResponse[]' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\MessageResponse[]' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\MessageResponse[]' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\MessageResponse[]' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1282,22 +1277,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\MessageResponse[]', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\MessageResponse[]', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1309,19 +1304,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+            $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1348,13 +1343,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\MessageResponse[]',
+                        '\TheSMSWorks\Client\Model\MessageResponse[]',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1362,7 +1356,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1375,7 +1369,7 @@ class MessagesApi
     /**
      * Operation messagesInboxPostAsync
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesInboxPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1394,7 +1388,7 @@ class MessagesApi
     /**
      * Operation messagesInboxPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesInboxPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1402,7 +1396,7 @@ class MessagesApi
      */
     public function messagesInboxPostAsyncWithHttpInfo($query, string $contentType = self::contentTypes['messagesInboxPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+        $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
         $request = $this->messagesInboxPostRequest($query, $contentType);
 
         return $this->client
@@ -1444,7 +1438,7 @@ class MessagesApi
     /**
      * Create request for operation 'messagesInboxPost'
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesInboxPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1473,7 +1467,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1500,7 +1494,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -1543,9 +1536,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesMessageidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\DeletedMessageResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\DeletedMessageResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function messagesMessageidDelete($messageid, string $contentType = self::contentTypes['messagesMessageidDelete'][0])
     {
@@ -1559,9 +1552,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesMessageidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\DeletedMessageResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\DeletedMessageResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesMessageidDeleteWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesMessageidDelete'][0])
     {
@@ -1602,13 +1595,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\DeletedMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\DeletedMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\DeletedMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\DeletedMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1620,22 +1613,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\DeletedMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\DeletedMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 400:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1647,22 +1640,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1674,19 +1667,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\DeletedMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\DeletedMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1713,13 +1706,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\DeletedMessageResponse',
+                        '\TheSMSWorks\Client\Model\DeletedMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1727,7 +1719,7 @@ class MessagesApi
                 case 400:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1735,7 +1727,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1775,7 +1767,7 @@ class MessagesApi
      */
     public function messagesMessageidDeleteAsyncWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesMessageidDelete'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\DeletedMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\DeletedMessageResponse';
         $request = $this->messagesMessageidDeleteRequest($messageid, $contentType);
 
         return $this->client
@@ -1854,7 +1846,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -1874,7 +1866,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -1917,9 +1908,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesMessageidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\MessageResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\MessageResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function messagesMessageidGet($messageid, string $contentType = self::contentTypes['messagesMessageidGet'][0])
     {
@@ -1933,9 +1924,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesMessageidGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\MessageResponse|\OpenAPI\Client\Model\ErrorModel|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\MessageResponse|\TheSMSWorks\Client\Model\ErrorModel|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesMessageidGetWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesMessageidGet'][0])
     {
@@ -1976,13 +1967,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\MessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\MessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\MessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\MessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1994,22 +1985,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\MessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\MessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 404:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2021,22 +2012,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2048,19 +2039,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\MessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\MessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -2087,13 +2078,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\MessageResponse',
+                        '\TheSMSWorks\Client\Model\MessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2101,7 +2091,7 @@ class MessagesApi
                 case 404:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2109,7 +2099,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2149,7 +2139,7 @@ class MessagesApi
      */
     public function messagesMessageidGetAsyncWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesMessageidGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\MessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\MessageResponse';
         $request = $this->messagesMessageidGetRequest($messageid, $contentType);
 
         return $this->client
@@ -2228,7 +2218,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -2248,7 +2238,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -2288,12 +2277,12 @@ class MessagesApi
     /**
      * Operation messagesPost
      *
-     * @param  \OpenAPI\Client\Model\Query $query query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messagesPost($query, string $contentType = self::contentTypes['messagesPost'][0])
     {
@@ -2304,12 +2293,12 @@ class MessagesApi
     /**
      * Operation messagesPostWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesPost'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\MessageResponse[]|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\MessageResponse[]|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesPostWithHttpInfo($query, string $contentType = self::contentTypes['messagesPost'][0])
     {
@@ -2350,13 +2339,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\MessageResponse[]' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\MessageResponse[]' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\MessageResponse[]' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\MessageResponse[]' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2368,22 +2357,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\MessageResponse[]', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\MessageResponse[]', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2395,19 +2384,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+            $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -2434,13 +2423,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\MessageResponse[]',
+                        '\TheSMSWorks\Client\Model\MessageResponse[]',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2448,7 +2436,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2461,7 +2449,7 @@ class MessagesApi
     /**
      * Operation messagesPostAsync
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2480,7 +2468,7 @@ class MessagesApi
     /**
      * Operation messagesPostAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2488,7 +2476,7 @@ class MessagesApi
      */
     public function messagesPostAsyncWithHttpInfo($query, string $contentType = self::contentTypes['messagesPost'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\MessageResponse[]';
+        $returnType = '\TheSMSWorks\Client\Model\MessageResponse[]';
         $request = $this->messagesPostRequest($query, $contentType);
 
         return $this->client
@@ -2530,7 +2518,7 @@ class MessagesApi
     /**
      * Create request for operation 'messagesPost'
      *
-     * @param  \OpenAPI\Client\Model\Query $query (required)
+     * @param  \TheSMSWorks\Client\Model\Query $query (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesPost'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2559,7 +2547,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -2586,7 +2574,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -2628,9 +2615,9 @@ class MessagesApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesScheduleGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\ScheduledMessagesResponse|\OpenAPI\Client\Model\ErrorModel
+     * @return \TheSMSWorks\Client\Model\ScheduledMessagesResponse|\TheSMSWorks\Client\Model\ErrorModel
      */
     public function messagesScheduleGet(string $contentType = self::contentTypes['messagesScheduleGet'][0])
     {
@@ -2643,9 +2630,9 @@ class MessagesApi
      *
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesScheduleGet'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\ScheduledMessagesResponse|\OpenAPI\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\ScheduledMessagesResponse|\TheSMSWorks\Client\Model\ErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesScheduleGetWithHttpInfo(string $contentType = self::contentTypes['messagesScheduleGet'][0])
     {
@@ -2686,13 +2673,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\ScheduledMessagesResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ScheduledMessagesResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ScheduledMessagesResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ScheduledMessagesResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2704,22 +2691,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ScheduledMessagesResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ScheduledMessagesResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -2731,19 +2718,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\ScheduledMessagesResponse';
+            $returnType = '\TheSMSWorks\Client\Model\ScheduledMessagesResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -2770,13 +2757,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ScheduledMessagesResponse',
+                        '\TheSMSWorks\Client\Model\ScheduledMessagesResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2784,7 +2770,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ErrorModel',
+                        '\TheSMSWorks\Client\Model\ErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -2822,7 +2808,7 @@ class MessagesApi
      */
     public function messagesScheduleGetAsyncWithHttpInfo(string $contentType = self::contentTypes['messagesScheduleGet'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\ScheduledMessagesResponse';
+        $returnType = '\TheSMSWorks\Client\Model\ScheduledMessagesResponse';
         $request = $this->messagesScheduleGetRequest($contentType);
 
         return $this->client
@@ -2885,7 +2871,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -2905,7 +2891,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -2948,9 +2933,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesScheduleMessageidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\CancelledMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\CancelledMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function messagesScheduleMessageidDelete($messageid, string $contentType = self::contentTypes['messagesScheduleMessageidDelete'][0])
     {
@@ -2964,9 +2949,9 @@ class MessagesApi
      * @param  string $messageid The ID of the message you would like returned (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['messagesScheduleMessageidDelete'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\CancelledMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\CancelledMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function messagesScheduleMessageidDeleteWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesScheduleMessageidDelete'][0])
     {
@@ -3007,13 +2992,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 200:
-                    if ('\OpenAPI\Client\Model\CancelledMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\CancelledMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\CancelledMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\CancelledMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -3025,22 +3010,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\CancelledMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\CancelledMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -3052,19 +3037,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\CancelledMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\CancelledMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -3091,13 +3076,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\CancelledMessageResponse',
+                        '\TheSMSWorks\Client\Model\CancelledMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -3105,7 +3089,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -3145,7 +3129,7 @@ class MessagesApi
      */
     public function messagesScheduleMessageidDeleteAsyncWithHttpInfo($messageid, string $contentType = self::contentTypes['messagesScheduleMessageidDelete'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\CancelledMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\CancelledMessageResponse';
         $request = $this->messagesScheduleMessageidDeleteRequest($messageid, $contentType);
 
         return $this->client
@@ -3224,7 +3208,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -3244,7 +3228,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
@@ -3284,12 +3267,12 @@ class MessagesApi
     /**
      * Operation sendFlashMessage
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendFlashMessage'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \OpenAPI\Client\Model\SendMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel
+     * @return \TheSMSWorks\Client\Model\SendMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel
      */
     public function sendFlashMessage($sms_message, string $contentType = self::contentTypes['sendFlashMessage'][0])
     {
@@ -3300,12 +3283,12 @@ class MessagesApi
     /**
      * Operation sendFlashMessageWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendFlashMessage'] to see the possible values for this operation
      *
-     * @throws \OpenAPI\Client\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \TheSMSWorks\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \OpenAPI\Client\Model\SendMessageResponse|\OpenAPI\Client\Model\ExtendedErrorModel|\OpenAPI\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \TheSMSWorks\Client\Model\SendMessageResponse|\TheSMSWorks\Client\Model\ExtendedErrorModel|\TheSMSWorks\Client\Model\ExtendedErrorModel, HTTP status code, HTTP response headers (array of strings)
      */
     public function sendFlashMessageWithHttpInfo($sms_message, string $contentType = self::contentTypes['sendFlashMessage'][0])
     {
@@ -3346,13 +3329,13 @@ class MessagesApi
                 );
             }
 
-            switch($statusCode) {
+            switch ($statusCode) {
                 case 201:
-                    if ('\OpenAPI\Client\Model\SendMessageResponse' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\SendMessageResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\SendMessageResponse' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\SendMessageResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -3364,22 +3347,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\SendMessageResponse', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\SendMessageResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 case 402:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -3391,22 +3374,22 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
                 default:
-                    if ('\OpenAPI\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
+                    if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\OpenAPI\Client\Model\ExtendedErrorModel' !== 'string') {
+                        if ('\TheSMSWorks\Client\Model\ExtendedErrorModel' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -3418,19 +3401,19 @@ class MessagesApi
                                     $statusCode,
                                     $response->getHeaders(),
                                     $content
-                                 );
+                                );
                             }
                         }
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\OpenAPI\Client\Model\ExtendedErrorModel', []),
+                        ObjectSerializer::deserialize($content, '\TheSMSWorks\Client\Model\ExtendedErrorModel', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
             }
 
-            $returnType = '\OpenAPI\Client\Model\SendMessageResponse';
+            $returnType = '\TheSMSWorks\Client\Model\SendMessageResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -3457,13 +3440,12 @@ class MessagesApi
                 $response->getStatusCode(),
                 $response->getHeaders()
             ];
-
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 201:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\SendMessageResponse',
+                        '\TheSMSWorks\Client\Model\SendMessageResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -3471,7 +3453,7 @@ class MessagesApi
                 case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -3479,7 +3461,7 @@ class MessagesApi
                 default:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\OpenAPI\Client\Model\ExtendedErrorModel',
+                        '\TheSMSWorks\Client\Model\ExtendedErrorModel',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -3492,7 +3474,7 @@ class MessagesApi
     /**
      * Operation sendFlashMessageAsync
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendFlashMessage'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3511,7 +3493,7 @@ class MessagesApi
     /**
      * Operation sendFlashMessageAsyncWithHttpInfo
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendFlashMessage'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3519,7 +3501,7 @@ class MessagesApi
      */
     public function sendFlashMessageAsyncWithHttpInfo($sms_message, string $contentType = self::contentTypes['sendFlashMessage'][0])
     {
-        $returnType = '\OpenAPI\Client\Model\SendMessageResponse';
+        $returnType = '\TheSMSWorks\Client\Model\SendMessageResponse';
         $request = $this->sendFlashMessageRequest($sms_message, $contentType);
 
         return $this->client
@@ -3561,7 +3543,7 @@ class MessagesApi
     /**
      * Create request for operation 'sendFlashMessage'
      *
-     * @param  \OpenAPI\Client\Model\Message $sms_message Message properties (required)
+     * @param  \TheSMSWorks\Client\Model\Message $sms_message Message properties (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendFlashMessage'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3590,7 +3572,7 @@ class MessagesApi
 
 
         $headers = $this->headerSelector->selectHeaders(
-            ['application/json;charset=UTF-8', ],
+            ['application/json;charset=UTF-8',],
             $contentType,
             $multipart
         );
@@ -3617,7 +3599,6 @@ class MessagesApi
                 }
                 // for HTTP post (form)
                 $httpBody = new MultipartStream($multipartContents);
-
             } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
                 # if Content-Type contains "application/json", json_encode the form parameters
                 $httpBody = \GuzzleHttp\Utils::jsonEncode($formParams);
